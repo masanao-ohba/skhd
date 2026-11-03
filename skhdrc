@@ -11,6 +11,10 @@ alt + shift - l : yabai -m window --swap east
 alt + shift - k : ~/.config/yabai/scripts/center-window.sh
 alt + shift - a : ~/.config/yabai/scripts/apply-layout.sh
 
+# Resize width (JIS: 0x29 = ;+ key, 0x1B = - key)
+alt + cmd - 0x29 : ~/.config/yabai/scripts/resize-width.sh grow
+alt + cmd - 0x1B : ~/.config/yabai/scripts/resize-width.sh shrink
+
 # Toggle
 alt - z: yabai -m window --toggle zoom-fullscreen
 alt - f: yabai -m window --toggle float; \
