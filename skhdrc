@@ -2,14 +2,13 @@
 # Focus
 alt - h: yabai -m window --focus west || yabai -m display --focus west
 alt - l: yabai -m window --focus east || yabai -m display --focus east
-alt - k: yabai -m window --focus south || yabai -m display --focus south
-alt - j: yabai -m window --focus north || yabai -m display --focus north
 
 # Swap / Move
 alt + shift - h : yabai -m window --swap west
 alt + shift - l : yabai -m window --swap east
 alt + shift - k : ~/.config/yabai/scripts/center-window.sh
-alt + shift - a : ~/.config/yabai/scripts/apply-layout.sh
+alt + shift - c : ~/.config/yabai/scripts/single-center.sh
+alt + shift - a : YABAI_MANUAL=1 ~/.config/yabai/scripts/apply-layout.sh
 
 # Resize width (JIS: 0x29 = ;+ key, 0x1B = - key)
 alt + cmd - 0x29 : ~/.config/yabai/scripts/resize-width.sh grow
